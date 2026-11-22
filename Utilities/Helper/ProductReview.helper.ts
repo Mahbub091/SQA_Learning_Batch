@@ -1,7 +1,7 @@
 import { expect, Page } from '@playwright/test';
-import { ProductReviewPage } from '../../PageObjectModel/ProductReview.page';
-import ActionUtils from '../ActionUtils';
-import { productDetailMessages } from '../testData/messages.data';
+import { ProductReviewPage } from '@root/PageObjectModel/ProductReview.page';
+import ActionUtils from '@root/Utilities/ActionUtils';
+import { productDetailMessages } from '@root/Utilities/testData/messages.data';
 
 export class ProductReviewHelper {
   private reviewPage: ProductReviewPage;

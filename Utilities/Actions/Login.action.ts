@@ -1,8 +1,8 @@
 import { Page } from '@playwright/test';
-import { LoginHelper } from '../Helper/Login.helper';
-import { RegisterHelper } from '../Helper/Register.helper';
-import { env } from '../config/env.config';
-import { generateUser, UserData } from '../testData/user.data';
+import { LoginHelper } from '@root/Utilities/Helper/Login.helper';
+import { RegisterHelper } from '@root/Utilities/Helper/Register.helper';
+import { env } from '@root/Utilities/config/env.config';
+import { generateUser, UserData } from '@root/Utilities/testData/user.data';
 
 export default class LoginAction {
   private loginHelper: LoginHelper;

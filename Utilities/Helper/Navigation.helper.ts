@@ -1,10 +1,10 @@
 import { expect, Page } from '@playwright/test';
-import { HeaderPage } from '../../PageObjectModel/Header.page';
-import { FooterPage } from '../../PageObjectModel/Footer.page';
-import { CatalogPage } from '../../PageObjectModel/Catalog.page';
-import ActionUtils from '../ActionUtils';
-import { urlFor } from '../config/env.config';
-import { escapeRegExp } from '../textUtils';
+import { HeaderPage } from '@root/PageObjectModel/Header.page';
+import { FooterPage } from '@root/PageObjectModel/Footer.page';
+import { CatalogPage } from '@root/PageObjectModel/Catalog.page';
+import ActionUtils from '@root/Utilities/ActionUtils';
+import { urlFor } from '@root/Utilities/config/env.config';
+import { escapeRegExp } from '@root/Utilities/textUtils';
 
 export class NavigationHelper {
   private headerPage: HeaderPage;

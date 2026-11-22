@@ -1,4 +1,4 @@
-import { staticData, toRegExp } from './data.loader';
+import { staticData, toRegExp } from '@root/Utilities/testData/data.loader';
 
 export interface CategoryData {
   name: string;

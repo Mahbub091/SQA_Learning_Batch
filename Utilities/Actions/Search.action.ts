@@ -1,6 +1,6 @@
 import { expect, Page } from '@playwright/test';
-import { SearchHelper } from '../Helper/Search.helper';
-import { searchData, searchMessages } from '../testData/search.data';
+import { SearchHelper } from '@root/Utilities/Helper/Search.helper';
+import { searchData, searchMessages } from '@root/Utilities/testData/search.data';
 
 export default class SearchAction {
   private searchHelper: SearchHelper;

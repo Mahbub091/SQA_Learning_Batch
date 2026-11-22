@@ -1,9 +1,9 @@
 import { expect, Page } from '@playwright/test';
-import { CheckoutPage } from '../../PageObjectModel/Checkout.page';
-import ActionUtils from '../ActionUtils';
-import { urlFor } from '../config/env.config';
-import { checkoutMessages } from '../testData/messages.data';
-import { AddressData } from '../testData/checkout.data';
+import { CheckoutPage } from '@root/PageObjectModel/Checkout.page';
+import ActionUtils from '@root/Utilities/ActionUtils';
+import { urlFor } from '@root/Utilities/config/env.config';
+import { checkoutMessages } from '@root/Utilities/testData/messages.data';
+import { AddressData } from '@root/Utilities/testData/checkout.data';
 
 export type CheckoutStep =
   'billing' | 'shipping' | 'shippingMethod' | 'paymentMethod' | 'paymentInfo' | 'confirmOrder';

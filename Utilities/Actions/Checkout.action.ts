@@ -1,10 +1,10 @@
 import { Page } from '@playwright/test';
-import { ProductHelper } from '../Helper/Product.helper';
-import { CartHelper } from '../Helper/Cart.helper';
-import { CheckoutHelper } from '../Helper/Checkout.helper';
-import { LoginHelper } from '../Helper/Login.helper';
-import { RegisterHelper } from '../Helper/Register.helper';
-import { cartPrimaryProduct } from '../testData/cart.data';
+import { ProductHelper } from '@root/Utilities/Helper/Product.helper';
+import { CartHelper } from '@root/Utilities/Helper/Cart.helper';
+import { CheckoutHelper } from '@root/Utilities/Helper/Checkout.helper';
+import { LoginHelper } from '@root/Utilities/Helper/Login.helper';
+import { RegisterHelper } from '@root/Utilities/Helper/Register.helper';
+import { cartPrimaryProduct } from '@root/Utilities/testData/cart.data';
 import {
   generateAddress,
   shippingMethods,
@@ -13,8 +13,8 @@ import {
   purchaseOrderNumber,
   ShippingMethodKey,
   PaymentMethodKey,
-} from '../testData/checkout.data';
-import { generateUser } from '../testData/user.data';
+} from '@root/Utilities/testData/checkout.data';
+import { generateUser } from '@root/Utilities/testData/user.data';
 
 export default class CheckoutAction {
   private productHelper: ProductHelper;

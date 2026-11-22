@@ -1,20 +1,24 @@
 import { Page } from '@playwright/test';
-import { ProductHelper } from '../Helper/Product.helper';
-import { CartHelper } from '../Helper/Cart.helper';
-import { CheckoutHelper } from '../Helper/Checkout.helper';
-import { LoginHelper } from '../Helper/Login.helper';
-import { RegisterHelper } from '../Helper/Register.helper';
-import { AccountHelper } from '../Helper/Account.helper';
-import { generateUser, UserData } from '../testData/user.data';
-import { generateAddress, shippingMethods, paymentMethods } from '../testData/checkout.data';
+import { ProductHelper } from '@root/Utilities/Helper/Product.helper';
+import { CartHelper } from '@root/Utilities/Helper/Cart.helper';
+import { CheckoutHelper } from '@root/Utilities/Helper/Checkout.helper';
+import { LoginHelper } from '@root/Utilities/Helper/Login.helper';
+import { RegisterHelper } from '@root/Utilities/Helper/Register.helper';
+import { AccountHelper } from '@root/Utilities/Helper/Account.helper';
+import { generateUser, UserData } from '@root/Utilities/testData/user.data';
+import {
+  generateAddress,
+  shippingMethods,
+  paymentMethods,
+} from '@root/Utilities/testData/checkout.data';
 import {
   updatedInfo,
   generateAccountAddress,
   editedAddressFields,
   orderProduct,
-} from '../testData/account.data';
-import { env } from '../config/env.config';
-import { accountMessages } from '../testData/messages.data';
+} from '@root/Utilities/testData/account.data';
+import { env } from '@root/Utilities/config/env.config';
+import { accountMessages } from '@root/Utilities/testData/messages.data';
 
 export default class AccountAction {
   private productHelper: ProductHelper;

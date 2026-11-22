@@ -1,4 +1,4 @@
-import { staticData } from './data.loader';
+import { staticData } from '@root/Utilities/testData/data.loader';
 
 export interface ProductData {
   name: string;

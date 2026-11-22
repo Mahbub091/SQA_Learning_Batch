@@ -1,8 +1,8 @@
 import { expect, Page } from '@playwright/test';
-import { LoginPage } from '../../PageObjectModel/Login.page';
-import ActionUtils from '../ActionUtils';
-import { env, urlFor } from '../config/env.config';
-import { loginMessages } from '../testData/messages.data';
+import { LoginPage } from '@root/PageObjectModel/Login.page';
+import ActionUtils from '@root/Utilities/ActionUtils';
+import { env, urlFor } from '@root/Utilities/config/env.config';
+import { loginMessages } from '@root/Utilities/testData/messages.data';
 
 export class LoginHelper {
   private loginPage: LoginPage;

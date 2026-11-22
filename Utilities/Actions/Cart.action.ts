@@ -1,8 +1,8 @@
 import { Page } from '@playwright/test';
-import { ProductHelper } from '../Helper/Product.helper';
-import { CartHelper } from '../Helper/Cart.helper';
-import { LoginHelper } from '../Helper/Login.helper';
-import { RegisterHelper } from '../Helper/Register.helper';
+import { ProductHelper } from '@root/Utilities/Helper/Product.helper';
+import { CartHelper } from '@root/Utilities/Helper/Cart.helper';
+import { LoginHelper } from '@root/Utilities/Helper/Login.helper';
+import { RegisterHelper } from '@root/Utilities/Helper/Register.helper';
 import {
   cartPrimaryProduct,
   cartSecondaryProduct,
@@ -11,8 +11,8 @@ import {
   validGiftCard,
   invalidGiftCard,
   estimateShipping,
-} from '../testData/cart.data';
-import { generateUser } from '../testData/user.data';
+} from '@root/Utilities/testData/cart.data';
+import { generateUser } from '@root/Utilities/testData/user.data';
 
 export default class CartAction {
   private productHelper: ProductHelper;

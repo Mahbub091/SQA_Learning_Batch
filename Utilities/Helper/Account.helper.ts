@@ -1,9 +1,9 @@
 import { expect, Page } from '@playwright/test';
-import { AccountPage } from '../../PageObjectModel/Account.page';
-import ActionUtils from '../ActionUtils';
-import { urlFor } from '../config/env.config';
-import { accountMessages } from '../testData/messages.data';
-import { AccountAddressData, CustomerInfoData } from '../testData/account.data';
+import { AccountPage } from '@root/PageObjectModel/Account.page';
+import ActionUtils from '@root/Utilities/ActionUtils';
+import { urlFor } from '@root/Utilities/config/env.config';
+import { accountMessages } from '@root/Utilities/testData/messages.data';
+import { AccountAddressData, CustomerInfoData } from '@root/Utilities/testData/account.data';
 
 export class AccountHelper {
   private accountPage: AccountPage;

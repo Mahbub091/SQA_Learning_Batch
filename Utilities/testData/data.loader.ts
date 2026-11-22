@@ -1,5 +1,5 @@
-import staticJson from '../../data/static.json';
-import dynamicJson from '../../data/dynamic.json';
+import staticJson from '@root/data/static.json';
+import dynamicJson from '@root/data/dynamic.json';
 
 /** Fixed values: categories, footer links, search terms, expected messages. */
 export const staticData = staticJson;

@@ -1,9 +1,9 @@
 import { Page } from '@playwright/test';
-import { ProductHelper } from '../Helper/Product.helper';
-import { EmailAFriendHelper } from '../Helper/EmailAFriend.helper';
-import { customComputer } from '../testData/product.data';
-import { FakeDataProvider } from '../testData/FakeDataProvider';
-import { invalidEmail } from '../testData/user.data';
+import { ProductHelper } from '@root/Utilities/Helper/Product.helper';
+import { EmailAFriendHelper } from '@root/Utilities/Helper/EmailAFriend.helper';
+import { customComputer } from '@root/Utilities/testData/product.data';
+import { FakeDataProvider } from '@root/Utilities/testData/FakeDataProvider';
+import { invalidEmail } from '@root/Utilities/testData/user.data';
 
 export default class EmailAFriendAction {
   private productHelper: ProductHelper;

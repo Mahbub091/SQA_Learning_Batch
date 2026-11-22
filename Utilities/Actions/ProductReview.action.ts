@@ -1,10 +1,10 @@
 import { Page } from '@playwright/test';
-import { ProductHelper } from '../Helper/Product.helper';
-import { ProductReviewHelper } from '../Helper/ProductReview.helper';
-import { LoginHelper } from '../Helper/Login.helper';
-import { RegisterHelper } from '../Helper/Register.helper';
-import { customComputer } from '../testData/product.data';
-import { FakeDataProvider } from '../testData/FakeDataProvider';
+import { ProductHelper } from '@root/Utilities/Helper/Product.helper';
+import { ProductReviewHelper } from '@root/Utilities/Helper/ProductReview.helper';
+import { LoginHelper } from '@root/Utilities/Helper/Login.helper';
+import { RegisterHelper } from '@root/Utilities/Helper/Register.helper';
+import { customComputer } from '@root/Utilities/testData/product.data';
+import { FakeDataProvider } from '@root/Utilities/testData/FakeDataProvider';
 
 export default class ProductReviewAction {
   private productHelper: ProductHelper;

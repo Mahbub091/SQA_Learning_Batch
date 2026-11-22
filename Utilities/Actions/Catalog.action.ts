@@ -1,6 +1,10 @@
 import { Page, test } from '@playwright/test';
-import { CatalogHelper } from '../Helper/Catalog.helper';
-import { filterCandidatePaths, sortableCategoryPath, sortOptions } from '../testData/catalog.data';
+import { CatalogHelper } from '@root/Utilities/Helper/Catalog.helper';
+import {
+  filterCandidatePaths,
+  sortableCategoryPath,
+  sortOptions,
+} from '@root/Utilities/testData/catalog.data';
 
 export type SortKey = keyof typeof sortOptions;
 

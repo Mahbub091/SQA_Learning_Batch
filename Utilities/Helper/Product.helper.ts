@@ -1,10 +1,10 @@
 import { expect, Page } from '@playwright/test';
-import { ProductPage } from '../../PageObjectModel/Product.page';
-import { HeaderPage } from '../../PageObjectModel/Header.page';
-import ActionUtils from '../ActionUtils';
-import { urlFor } from '../config/env.config';
-import { parsePrice } from '../textUtils';
-import { productDetailMessages } from '../testData/messages.data';
+import { ProductPage } from '@root/PageObjectModel/Product.page';
+import { HeaderPage } from '@root/PageObjectModel/Header.page';
+import ActionUtils from '@root/Utilities/ActionUtils';
+import { urlFor } from '@root/Utilities/config/env.config';
+import { parsePrice } from '@root/Utilities/textUtils';
+import { productDetailMessages } from '@root/Utilities/testData/messages.data';
 
 export class ProductHelper {
   private productPage: ProductPage;

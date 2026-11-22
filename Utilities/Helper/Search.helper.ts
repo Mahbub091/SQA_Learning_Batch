@@ -1,10 +1,10 @@
 import { expect, Page } from '@playwright/test';
-import { HeaderPage } from '../../PageObjectModel/Header.page';
-import { SearchPage } from '../../PageObjectModel/Search.page';
-import ActionUtils from '../ActionUtils';
-import { urlFor } from '../config/env.config';
-import { searchMessages } from '../testData/search.data';
-import { parsePrice } from '../textUtils';
+import { HeaderPage } from '@root/PageObjectModel/Header.page';
+import { SearchPage } from '@root/PageObjectModel/Search.page';
+import ActionUtils from '@root/Utilities/ActionUtils';
+import { urlFor } from '@root/Utilities/config/env.config';
+import { searchMessages } from '@root/Utilities/testData/search.data';
+import { parsePrice } from '@root/Utilities/textUtils';
 
 export class SearchHelper {
   private headerPage: HeaderPage;

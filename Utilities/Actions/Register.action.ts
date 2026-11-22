@@ -1,9 +1,9 @@
 import { Page } from '@playwright/test';
-import { LoginHelper } from '../Helper/Login.helper';
-import { RegisterField, RegisterHelper } from '../Helper/Register.helper';
-import { env } from '../config/env.config';
-import { registrationMessages } from '../testData/messages.data';
-import { generateUser, invalidEmail } from '../testData/user.data';
+import { LoginHelper } from '@root/Utilities/Helper/Login.helper';
+import { RegisterField, RegisterHelper } from '@root/Utilities/Helper/Register.helper';
+import { env } from '@root/Utilities/config/env.config';
+import { registrationMessages } from '@root/Utilities/testData/messages.data';
+import { generateUser, invalidEmail } from '@root/Utilities/testData/user.data';
 
 type RequiredField = 'firstName' | 'lastName' | 'email' | 'password';
 

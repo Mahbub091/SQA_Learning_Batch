@@ -1,7 +1,7 @@
 import { expect, Page } from '@playwright/test';
-import { EmailAFriendPage } from '../../PageObjectModel/EmailAFriend.page';
-import ActionUtils from '../ActionUtils';
-import { productDetailMessages } from '../testData/messages.data';
+import { EmailAFriendPage } from '@root/PageObjectModel/EmailAFriend.page';
+import ActionUtils from '@root/Utilities/ActionUtils';
+import { productDetailMessages } from '@root/Utilities/testData/messages.data';
 
 export class EmailAFriendHelper {
   private emailPage: EmailAFriendPage;

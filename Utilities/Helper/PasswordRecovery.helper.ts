@@ -1,6 +1,6 @@
 import { expect, Page } from '@playwright/test';
-import { PasswordRecoveryPage } from '../../PageObjectModel/PasswordRecovery.page';
-import ActionUtils from '../ActionUtils';
+import { PasswordRecoveryPage } from '@root/PageObjectModel/PasswordRecovery.page';
+import ActionUtils from '@root/Utilities/ActionUtils';
 
 export class PasswordRecoveryHelper {
   private recoveryPage: PasswordRecoveryPage;

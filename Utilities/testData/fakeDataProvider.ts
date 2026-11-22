@@ -1,6 +1,6 @@
 import { faker } from '@faker-js/faker';
-import { env } from '../config/env.config';
-import { dynamicData } from './data.loader';
+import { env } from '@root/Utilities/config/env.config';
+import { dynamicData } from '@root/Utilities/testData/data.loader';
 
 export interface UserData {
   firstName: string;
@@ -100,5 +100,11 @@ export class FakeDataProvider {
   static personalMessage(): string {
     const { messageSentenceCount } = dynamicData.emailAFriend;
     return faker.lorem.sentences(messageSentenceCount);
+  }
+
+  /** A short enquiry body for the Contact Us form. */
+  static enquiryMessage(): string {
+    const { enquirySentenceCount } = dynamicData.contactUs;
+    return faker.lorem.sentences(enquirySentenceCount);
   }
 }

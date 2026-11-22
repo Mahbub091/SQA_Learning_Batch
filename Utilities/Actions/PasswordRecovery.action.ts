@@ -1,9 +1,9 @@
 import { Page } from '@playwright/test';
-import { LoginHelper } from '../Helper/Login.helper';
-import { PasswordRecoveryHelper } from '../Helper/PasswordRecovery.helper';
-import { RegisterHelper } from '../Helper/Register.helper';
-import { passwordRecoveryMessages } from '../testData/messages.data';
-import { generateUser, invalidEmail } from '../testData/user.data';
+import { LoginHelper } from '@root/Utilities/Helper/Login.helper';
+import { PasswordRecoveryHelper } from '@root/Utilities/Helper/PasswordRecovery.helper';
+import { RegisterHelper } from '@root/Utilities/Helper/Register.helper';
+import { passwordRecoveryMessages } from '@root/Utilities/testData/messages.data';
+import { generateUser, invalidEmail } from '@root/Utilities/testData/user.data';
 
 export default class PasswordRecoveryAction {
   private loginHelper: LoginHelper;

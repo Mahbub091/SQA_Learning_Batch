@@ -1,5 +1,5 @@
-import { staticData } from './data.loader';
-import { FakeDataProvider } from './FakeDataProvider';
+import { staticData } from '@root/Utilities/testData/data.loader';
+import { FakeDataProvider } from '@root/Utilities/testData/FakeDataProvider';
 
 export interface CustomerInfoData {
   firstName: string;

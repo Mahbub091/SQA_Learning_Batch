@@ -1,6 +1,10 @@
 import { Page } from '@playwright/test';
-import { NavigationHelper } from '../Helper/Navigation.helper';
-import { CategoryData, FooterLinkData, SubCategoryData } from '../testData/catalog.data';
+import { NavigationHelper } from '@root/Utilities/Helper/Navigation.helper';
+import {
+  CategoryData,
+  FooterLinkData,
+  SubCategoryData,
+} from '@root/Utilities/testData/catalog.data';
 
 export default class NavigationAction {
   private navigationHelper: NavigationHelper;

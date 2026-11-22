@@ -1,8 +1,8 @@
 import { expect, Locator, Page } from '@playwright/test';
-import { RegisterPage } from '../../PageObjectModel/Register.page';
-import ActionUtils from '../ActionUtils';
-import { UserData } from '../testData/user.data';
-import { registrationMessages } from '../testData/messages.data';
+import { RegisterPage } from '@root/PageObjectModel/Register.page';
+import ActionUtils from '@root/Utilities/ActionUtils';
+import { UserData } from '@root/Utilities/testData/user.data';
+import { registrationMessages } from '@root/Utilities/testData/messages.data';
 
 export type RegisterField = 'firstName' | 'lastName' | 'email' | 'password' | 'confirmPassword';
 

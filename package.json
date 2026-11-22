@@ -20,6 +20,10 @@
     "test:cart": "npx playwright test --grep @cart",
     "test:checkout": "npx playwright test --grep @checkout",
     "test:account": "npx playwright test --grep @account",
+    "test:wishlist": "npx playwright test --grep @wishlist",
+    "test:compare": "npx playwright test --grep @compare",
+    "test:newsletter": "npx playwright test --grep @newsletter",
+    "test:contact-us": "npx playwright test --grep @contact-us",
     "typecheck": "tsc --noEmit",
     "report": "npx playwright show-report"
   },

@@ -1,5 +1,5 @@
-import { staticData } from './data.loader';
-import { ProductData } from './product.data';
+import { staticData } from '@root/Utilities/testData/data.loader';
+import { ProductData } from '@root/Utilities/testData/product.data';
 
 export const cartPrimaryProduct: ProductData = staticData.cart.primaryProduct;
 export const cartSecondaryProduct: ProductData = staticData.cart.secondaryProduct;

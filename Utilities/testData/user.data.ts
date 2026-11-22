@@ -1,5 +1,5 @@
-import { staticData } from './data.loader';
-import { FakeDataProvider, UserData } from './FakeDataProvider';
+import { staticData } from '@root/Utilities/testData/data.loader';
+import { FakeDataProvider, UserData } from '@root/Utilities/testData/FakeDataProvider';
 
 export type { UserData };
 

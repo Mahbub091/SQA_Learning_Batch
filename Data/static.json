@@ -222,6 +222,14 @@
     }
   },
 
+  "newsletter": {
+    "_note": "Field id/class guesses follow nopCommerce's NewsletterBox partial view (#newsletter-email, #newsletter-subscribe-button). Not checked against this instance's live DOM yet."
+  },
+
+  "contactUs": {
+    "_note": "Field ids follow nopCommerce's ContactUs view (FullName, Email, Enquiry). Not checked against this instance's live DOM yet."
+  },
+
   "invalidInputs": {
     "invalidEmail": "not-an-email"
   },
@@ -280,6 +288,12 @@
       "oldPasswordWrong": "old password doesn't match",
       "passwordTooShort": "password should have at least 6 characters",
       "passwordMismatch": "password and confirmation password do not match"
+    },
+    "newsletter": {
+      "subscribed": "thank you for signing up for our newsletter"
+    },
+    "contactUs": {
+      "sent": "your enquiry has been sent to the store owner"
     }
   }
 }

@@ -1,8 +1,8 @@
 import { expect, Page } from '@playwright/test';
-import { CatalogPage } from '../../PageObjectModel/Catalog.page';
-import ActionUtils from '../ActionUtils';
-import { urlFor } from '../config/env.config';
-import { isNumberSorted, isSortedAscending, parsePrice } from '../textUtils';
+import { CatalogPage } from '@root/PageObjectModel/Catalog.page';
+import ActionUtils from '@root/Utilities/ActionUtils';
+import { urlFor } from '@root/Utilities/config/env.config';
+import { isNumberSorted, isSortedAscending, parsePrice } from '@root/Utilities/textUtils';
 
 export interface PriceRange {
   min: number;

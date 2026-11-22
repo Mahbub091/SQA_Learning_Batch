@@ -1,10 +1,10 @@
 import { expect, Page } from '@playwright/test';
-import { CartPage } from '../../PageObjectModel/Cart.page';
-import ActionUtils from '../ActionUtils';
-import { urlFor } from '../config/env.config';
-import { parsePrice } from '../textUtils';
-import { cartMessages } from '../testData/messages.data';
-import { EstimateShippingData } from '../testData/cart.data';
+import { CartPage } from '@root/PageObjectModel/Cart.page';
+import ActionUtils from '@root/Utilities/ActionUtils';
+import { urlFor } from '@root/Utilities/config/env.config';
+import { parsePrice } from '@root/Utilities/textUtils';
+import { cartMessages } from '@root/Utilities/testData/messages.data';
+import { EstimateShippingData } from '@root/Utilities/testData/cart.data';
 
 export class CartHelper {
   private cartPage: CartPage;

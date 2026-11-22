@@ -1,7 +1,11 @@
 import { Page } from '@playwright/test';
-import { ProductHelper } from '../Helper/Product.helper';
-import { customComputer, giftCardProduct, quantityBoundaries } from '../testData/product.data';
-import { FakeDataProvider } from '../testData/FakeDataProvider';
+import { ProductHelper } from '@root/Utilities/Helper/Product.helper';
+import {
+  customComputer,
+  giftCardProduct,
+  quantityBoundaries,
+} from '@root/Utilities/testData/product.data';
+import { FakeDataProvider } from '@root/Utilities/testData/FakeDataProvider';
 
 export type QuantityBoundaryKey = keyof typeof quantityBoundaries;
 

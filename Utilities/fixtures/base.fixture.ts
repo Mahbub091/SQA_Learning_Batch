@@ -1,19 +1,23 @@
 import { test as base, BrowserContext } from '@playwright/test';
-import ActionUtils from '../ActionUtils';
-import { LoginHelper } from '../Helper/Login.helper';
-import LoginActions from '../Actions/Login.action';
-import RegisterActions from '../Actions/Register.action';
-import PasswordRecoveryActions from '../Actions/PasswordRecovery.action';
-import NavigationActions from '../Actions/Navigation.action';
-import CatalogActions from '../Actions/Catalog.action';
-import SearchActions from '../Actions/Search.action';
-import ProductActions from '../Actions/Product.action';
-import ProductReviewActions from '../Actions/ProductReview.action';
-import EmailAFriendActions from '../Actions/EmailAFriend.action';
-import CartActions from '../Actions/Cart.action';
-import CheckoutActions from '../Actions/Checkout.action';
-import AccountActions from '../Actions/Account.action';
-import { LoginPage } from '../../PageObjectModel/Login.page';
+import ActionUtils from '@root/Utilities/ActionUtils';
+import { LoginHelper } from '@root/Utilities/Helper/Login.helper';
+import LoginActions from '@root/Utilities/Actions/Login.action';
+import RegisterActions from '@root/Utilities/Actions/Register.action';
+import PasswordRecoveryActions from '@root/Utilities/Actions/PasswordRecovery.action';
+import NavigationActions from '@root/Utilities/Actions/Navigation.action';
+import CatalogActions from '@root/Utilities/Actions/Catalog.action';
+import SearchActions from '@root/Utilities/Actions/Search.action';
+import ProductActions from '@root/Utilities/Actions/Product.action';
+import ProductReviewActions from '@root/Utilities/Actions/ProductReview.action';
+import EmailAFriendActions from '@root/Utilities/Actions/EmailAFriend.action';
+import CartActions from '@root/Utilities/Actions/Cart.action';
+import CheckoutActions from '@root/Utilities/Actions/Checkout.action';
+import AccountActions from '@root/Utilities/Actions/Account.action';
+import WishlistActions from '@root/Utilities/Actions/Wishlist.action';
+import CompareActions from '@root/Utilities/Actions/Compare.action';
+import NewsletterActions from '@root/Utilities/Actions/Newsletter.action';
+import ContactUsActions from '@root/Utilities/Actions/ContactUs.action';
+import { LoginPage } from '@root/PageObjectModel/Login.page';
 
 interface TestFixtures {
   browserContext: BrowserContext;
@@ -32,6 +36,10 @@ interface TestFixtures {
   cartActions: CartActions;
   checkoutActions: CheckoutActions;
   accountActions: AccountActions;
+  wishlistActions: WishlistActions;
+  compareActions: CompareActions;
+  newsletterActions: NewsletterActions;
+  contactUsActions: ContactUsActions;
 }
 
 const test = base.extend<TestFixtures>({
@@ -93,6 +101,18 @@ const test = base.extend<TestFixtures>({
   },
   accountActions: async ({ runner }, use) => {
     await use(new AccountActions(runner.page));
+  },
+  wishlistActions: async ({ runner }, use) => {
+    await use(new WishlistActions(runner.page));
+  },
+  compareActions: async ({ runner }, use) => {
+    await use(new CompareActions(runner.page));
+  },
+  newsletterActions: async ({ runner }, use) => {
+    await use(new NewsletterActions(runner.page));
+  },
+  contactUsActions: async ({ runner }, use) => {
+    await use(new ContactUsActions(runner.page));
   },
 });
 
